@@ -1,0 +1,83 @@
+{
+  "@@locale": "en",
+  "appTitle": "Nimbo",
+  "headlineOff": "When do you want to wake up?",
+  "headlineOn": "Sleep well",
+  "sublineOff": "Pick a window and I'll spread the alarms across it.",
+  "sublineOn": "Your alarms are set. The next one rings at {time}.",
+  "@sublineOn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "from": "From",
+  "until": "Until",
+  "nextDay": "next day",
+  "everyTitle": "An alarm every {minutes} minutes",
+  "@everyTitle": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesShort": "min",
+  "extraTitle": "More alarms at the end",
+  "extraSubtitle": "Adds one halfway through the last gap",
+  "alarmCount": "{count, plural, =1{1 alarm} other{{count} alarms}}",
+  "@alarmCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "today": "today",
+  "tomorrow": "tomorrow",
+  "extraAlarmLabel": "{time}, extra alarm",
+  "@extraAlarmLabel": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "setAlarms": "Set alarms",
+  "turnOff": "Turn off alarms",
+  "done": "Done",
+  "permissionDenied": "Nimbo isn't allowed to set alarms. Allow it in Settings.",
+  "openSettings": "Open Settings",
+  "tooMany": "That would be {count} alarms. Pick a shorter window or a longer gap, up to {max}.",
+  "@tooMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "failed": "The alarms couldn't be set. Try again.",
+  "alarmTitle": "Time to wake up",
+  "alarmStop": "Stop",
+  "alarmAwake": "I'm awake",
+  "tabSingle": "One alarm",
+  "tabMultiple": "Several alarms",
+  "at": "At",
+  "sublineOffSingle": "Pick a time and I'll wake you then.",
+  "sublineOnSingle": "Your alarm is set for {time}.",
+  "@sublineOnSingle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "setAlarm": "Set alarm",
+  "turnOffSingle": "Turn off alarm",
+  "switchToDay": "Switch to the day sky",
+  "switchToNight": "Switch to the night sky"
+}
